@@ -1,0 +1,11 @@
+
+body { font-family: Arial, sans-serif; margin:0; padding:0; }
+.bg-black { background:#000; }
+.text-gold-400 { color:#D4AF37; }
+.text-gold-200 { color:#F3E7C6; }
+.text-gold-300 { color:#E9D79A; }
+.bg-gold-400 { background:#D4AF37; }
+.border-gold-400 { border-color:#D4AF37; }
+.border-gold-500 { border-color:#b8902e; }
+.rounded-2xl { border-radius:1rem; }
+.font-bold { font-weight:700; }

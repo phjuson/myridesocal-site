@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>myRideSoCal — Private Transport Service</title>
+  <meta name="description" content="Private Transport Service across Southern California. Mercedes‑Benz Sprinter 2500. Airport, Port, Hotel, Corporate Travel, City Tours & Special Events." />
+  <meta name="keywords" content="LAX transfer, Sprinter van, group transportation, Los Angeles, airport shuttle, private driver" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <meta property="og:title" content="myRideSoCal — Private Transport Service" />
+  <meta property="og:description" content="Ride in style with our Mercedes‑Benz Sprinter. Airport transfers, tours, events, and corporate travel." />
+  <meta property="og:image" content="assets/logo.jpg" />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-row">
+      <div class="brand">
+        <img src="assets/logo.jpg" alt="myRideSoCal logo" class="brand-logo">
+        <div class="brand-text">
+          <div class="brand-name">myRideSoCal</div>
+          <div class="brand-tag">Private Transport Service</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#services">Services</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-gold" href="tel:+19498705313">Call 949.870.5313</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay">
+      <div class="container">
+        <h1>Mercedes‑Benz Sprinter 2500 • Group Rides Across SoCal</h1>
+        <p>Airport • Port • Hotel • Corporate • City Tours • Special Events</p>
+        <div class="hero-ctas">
+          <a href="#estimate" class="btn btn-gold">Instant Fare Estimate</a>
+          <a href="#contact" class="btn btn-outline">Reserve Your Date</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section container">
+    <h2>Our Services</h2>
+    <div class="grid">
+      <div class="card">
+        <div class="card-title">Airport Transfers</div>
+        <p>Seamless pickups & drop‑offs at all SoCal airports with flight tracking.</p>
+        <ul>
+          <li>Curbside or meet‑and‑greet</li>
+          <li>Real‑time monitoring</li>
+          <li>Luggage assistance</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Port Transfers</div>
+        <p>Reliable rides to and from cruise terminals & ports.</p>
+        <ul>
+          <li>Group coordination</li>
+          <li>On‑time arrivals</li>
+          <li>Comfort & luggage space</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Hotel Transfers</div>
+        <p>Smooth transport to and from hotels and resorts.</p>
+        <ul>
+          <li>Front‑door pickup</li>
+          <li>Business & leisure friendly</li>
+          <li>Premium comfort</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Corporate Travel</div>
+        <p>Professional rides for executives, clients, and staff.</p>
+        <ul>
+          <li>Confidential & discreet</li>
+          <li>On‑demand scheduling</li>
+          <li>Hourly charters</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Private City Tours</div>
+        <p>Discover LA and SoCal landmarks with private guides.</p>
+        <ul>
+          <li>Custom itineraries</li>
+          <li>Photo stops</li>
+          <li>Group flexibility</li>
+        </ul>
+      </div>
+      <div class="card">
+        <div class="card-title">Special Events</div>
+        <p>Weddings, concerts, parties, and VIP itineraries.</p>
+        <ul>
+          <li>On‑site coordination</li>
+          <li>Luxury vehicles</li>
+          <li>Event flexibility</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" class="section container">
+    <h2>Transparent Pricing</h2>
+    <p class="muted">No base fare • $50 minimum • Rush‑hour aware per‑mile rates</p>
+    <div class="grid two">
+      <div class="card">
+        <div class="card-title">Instant Fare Estimate</div>
+        <div class="form-grid">
+          <label>From
+            <input id="from" placeholder="Pickup address / airport" />
+          </label>
+          <label>To
+            <input id="to" placeholder="Drop‑off address / airport" />
+          </label>
+          <label>Date
+            <input id="date" type="date" />
+          </label>
+          <label>Time
+            <input id="time" type="time" />
+          </label>
+          <label>Passengers
+            <input id="pax" type="number" min="1" max="15" value="1" />
+          </label>
+          <label>Estimated Distance (mi)
+            <input id="distance" type="number" min="1" max="300" value="20" />
+          </label>
+        </div>
+        <div class="row space-between box">
+          <label class="switch">
+            <input id="roundtrip" type="checkbox" />
+            <span>Roundtrip (save ~10%)</span>
+          </label>
+          <span id="rushLabel" class="muted">✅ Off‑Peak</span>
+        </div>
+        <hr/>
+        <div class="row space-between">
+          <div>
+            <div class="muted small">Estimated Fare</div>
+            <div class="estimate" id="estimateTotal">$50</div>
+            <div class="muted tiny" id="perMile">Per‑mile: $3.25 • Min $50 • (Final quote may vary.)</div>
+          </div>
+          <a href="#contact" class="btn btn-gold">Request Final Quote</a>
+        </div>
+      </div>
+      <div class="card">
+        <div class="card-title">Popular Routes (Sample)</div>
+        <div class="box">
+          <div class="tiny">LAX ⇄ Anaheim</div>
+          <div class="small">Typical distance: 34–38 mi</div>
+          <div class="small">Travel time: 45–80 min</div>
+        </div>
+        <div class="box">
+          <div class="tiny">OC ⇄ San Diego</div>
+          <div class="small">Typical distance: 85–95 mi</div>
+          <div class="small">Travel time: 1h30–2h30</div>
+        </div>
+        <p class="muted tiny">Great for Disneyland trips, beach days, conventions, and event shuttles.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section tinted">
+    <div class="container">
+      <h2>Book with Us</h2>
+      <div class="grid two">
+        <div class="card dark">
+          <div class="card-title">Quick Contact</div>
+          <p>📞 <a href="tel:+19498705313">949.870.5313</a></p>
+          <p>📧 <a href="mailto:myRideSoCal@gmail.com">myRideSoCal@gmail.com</a></p>
+          <p>Facebook: <a href="https://www.facebook.com/profile.php?id=61579358532279" target="_blank">@MyRideSoCal</a></p>
+        </div>
+        <div class="card dark center">
+          <img src="assets/logo.jpg" alt="logo" class="footer-logo">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <div class="brand">
+        <img src="assets/logo.jpg" alt="myRideSoCal logo" class="brand-logo small">
+        <div>
+          <div class="brand-name">myRideSoCal</div>
+          <div class="brand-tag small">Private Transport Service</div>
+        </div>
+      </div>
+      <div class="tiny">© <span id="year"></span> myRideSoCal • All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
